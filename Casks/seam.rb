@@ -1,6 +1,6 @@
 cask "seam" do
-  version "0.8.4"
-  sha256 "afb6580c44c69b9893c6d526fa430d53b4e2bbd1199a6eeda1e30800d74a6963"
+  version "0.8.5"
+  sha256 "b2e554a19e3bbf6997a12b546b59f36a7dd77d4027a3b87126ccbbd1193f3553"
 
   url "https://github.com/seam-app/Seam/releases/download/v#{version}/Seam_#{version}_universal.dmg"
   name "Seam"
